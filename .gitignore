@@ -1,0 +1,58 @@
+# IDE相关文件
+.idea/
+*.iml
+
+# 视频文件
+*.ev4a
+
+# 二进制文件
+*.exe
+*.bin
+*.pth
+*.pt
+*.h5
+*.msgpack
+*.rar
+*.zip
+
+# 数据文件
+*.txt
+*.json
+*.xlsx
+*.csv
+
+# 日志文件
+*.log
+
+# 模型文件
+model.*
+*.w2v
+
+# 临时文件
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 证书文件
+*.cer
+
+# 文档文件
+*.pdf
+*.pptx
+*.ppt
+
+# Neo4j相关文件
+neo4j-community-*/
+
+# 其他不需要的目录
+labs/
+data/
+import/
+licenses/
+logs/
+plugins/
+runs/
